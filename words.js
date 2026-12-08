@@ -93,7 +93,7 @@ Two years ago, at 11 in the evening, you asked me to be your person again. I sai
 
 Minsan naiisip ko pa rin kung paano tayo nagsimula. A GC named Pritong Dinosaur. A girl who always put the apostrophe. Sayouts I sent without my name, kasi ayoko lang na mag-isa ka. I didn’t know I was writing to the love of my life.
 
-We lost each other for a while. I won’t pretend it didn’t hurt. Pero kung ’yun ang daan pabalik sa’yo, I would walk it again, every light, all nine of them.
+We lost each other before we ever met. No real names, no real accounts, just you and me behind RP profiles. I won’t pretend it didn’t hurt. Pero kung ’yun ang daan pabalik sa’yo, I would walk it again, every light, all nine of them.
 
 Thank you for these two years. For every meal you cooked while I was stuck to your back. For staying up when I was sick. For the rides, the long calls, the bati na tayo after every tampo. Thank you for choosing me on the easy days, and lalo na on the hard ones.
 
