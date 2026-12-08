@@ -57,7 +57,7 @@ g.setTransform(1,0,0,1,0,0);
 if(wipe>0)for(let y=0,i=0;y<H;y+=10)for(let x=0;x<W;x+=10,i++)if(rnd(i)<wipe)R(x,y,10,10,'#1a0c10');
 const k=$('mark');k.hidden=!ctl;if(ctl){while(k.children.length<things.length)k.append(document.createElement('span'));[...k.children].forEach((e,i)=>{const o=things[i];e.hidden=!o;if(!o)return;if(e.textContent!==o.label)e.textContent=o.label;const hw=e.offsetWidth/2+8,x=(o.x-c)*Z,off=x<-20||x>innerWidth+20;e.hidden=off&&things.some(q=>q!==o&&((q.x-c)*Z>0&&(q.x-c)*Z<innerWidth||Math.abs(q.x-me.x)<Math.abs(o.x-me.x)||q.x===o.x&&things.indexOf(q)<i));e.style.left=Math.round(Math.max(hw,Math.min(innerWidth-hw,x)))+'px';e.style.top=Math.max(84,Math.round(o.y*Z)-12)+'px'})}}
 const fade=async(a,b)=>{for(let i=0;i<=8;i++){wipe=a+(b-a)*i/8;await new Promise(r=>setTimeout(r,calm?10:45))}wipe=b};
-const hud=()=>$('dots').textContent=Object.keys(save.f).length+'/9 stars'.slice(0,innerWidth<600?2:8);
+const hud=()=>$('dots').textContent=Object.keys(save.f).filter(k=>k!=='b').length+'/8 stars'.slice(0,innerWidth<600?2:8);
 async function scene(s,x,o={}){S=s;things=[];flies=[];fx=[];talk=null;Object.assign(me,{x,on:1,who:'her',mood:'ok',dir:1,to:null,goal:null,walk:0,hop:0,sit:0,hold:0,y:0,patch:0,hs:0},o);cx=s.cam!=null?s.cam:!s.w?0:s.w<W?(s.w-W)/2:Math.max(0,Math.min(s.w-W,x-W/2))}
 const light=(id,x,y,text)=>{if(flies.every(f=>f.id!==id))flies.push({id,x,y,text,got:0})};
 const hint=t=>{$('hint').hidden=!t;$('hint').firstChild.textContent=t||''};
