@@ -65,9 +65,10 @@ async function argue(){const f=FIGHT[(SP.fi=(SP.fi??-1)+1)%FIGHT.length];keepSP(
 
 /* ===== the house ===== */
 const COL=['#b9d0a8','#f8c0c0','#c9b8e8','#a8c8e8','#f8dca0','#e8a890'];
-const bahay={w:820,sp:78,draw:plain,d3:{look:'warm',sky:NI,build(g){star3(g,260);shell(g,820,'#f6dcb0','#9a5432',146);
+const oras=()=>{const d=now();return d.getHours()+d.getMinutes()/60};
+const bahay={w:820,sp:78,draw:plain,d3:{look(){return ORA(oras())[0]==='day'?'day':'warm'},sky(){return ORA(oras())[1]},build(g){this.sr=star3(g,260);shell(g,820,'#f6dcb0','#9a5432',146);
 /* saGe's space */table3(g,56,-38,56,26,24,'#b8744a');box(g,52,25,-44,28,19,2,'#1c1418',1);box(g,52,27,-42.8,25,15,1,'#9ab0e0',.3,.7);box(g,50,24,-32,20,1.4,8,'#454856',.5);cyl(g,78,24,-36,3,2.6,7,'#8fbf6a');box(g,52,78,-58,60,3,10,C.beam,1);for(let i=0;i<9;i++)box(g,28+i*5.4,81,-58,4,10+rnd(i)*6,8,LC[i%4],.4);box(g,122,50,-62,44,34,2,'#c98a58',1);const b=ball(g,134,8,-18,15,'#6a8a58');b.scale.y=.7;
-window3(g,226,66,50,42,NI);
+this.wi=window3(g,226,66,50,42,NI);
 /* Sab's space */table3(g,342,-38,52,24,24,'#fff4ec');ring(g,342,46,-48,15,2,GOLD);const mi=cyl(g,342,0,-49,14,14,1,'#cfe4f4',.3);mi.rotation.x=1.57;mi.position.y=46;for(const[x,c]of[[324,'#f8816c'],[330,'#c9b0ff'],[358,'#ffd07a']])cyl(g,x,24,-34,2,2,8,c);sun3(g,384,-38,.45);
 /* living room */box(g,444,0,-44,32,24,22,'#b8744a',2);box(g,444,24,-44,28,16,11,'#c96a48',3);for(const x of[436,452])cyl(g,x,0,-37,4.4,4.4,1.4,'#2b1d26').rotation.x=1.57;g.children.slice(-2).forEach(q=>q.position.y=32);cyl(g,604,0,-22,19,20,5,'#8a6ac0');g.d=dog3();g.d.o.position.set(604,4,-22);g.add(g.d.o);
 /* front door */box(g,782,0,-61,42,76,4,C.beam,2);box(g,782,0,-59.4,34,70,4,'#5c9484',2);ball(g,794,32,-56,1.8,GOLD);wires(g,8,812,130,-57);for(const x of[166,294,404])box(g,x,0,-60,4,146,8,C.beam,.6);/* the album, on its shelf */box(g,512,64,-56,46,3,14,C.beam,.6);for(const a of[-1,1]){const p=box(g,512+a*8,67,-54,15,2,11,'#fffdf8',.4);p.rotation.set(.5,0,a*.12);box(g,512+a*8,71,-51.5,8,.6,6,a<0?'#f8a0b0':'#8fc0e0',0).rotation.set(.5,0,a*.12)}cyl(g,494,67,-56,2.6,2,6,'#c96a48');ball(g,494,76,-56,4,'#6aa860')},
