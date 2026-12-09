@@ -17,8 +17,8 @@ drop:[["ayun fast forward... napansin ko na lang bigla na broccane ka based on y
 why:[["she honestly don't know why she's doing it( sending u sum reminders) except that she wanted you to feel less alone, to feel cared of and to keep going even on days u felt heavy or tired, out of genuine care na something she can't fully explain pa why, bakit ikaw",M12],["and when she saw ur replies, that's when she realized that somehow she was making an impact, that's when she understood now why she should keep doing it aaand somewhere along the way. i think she fell inlove with the idea of u, making little scenarios in her head that she thought might never happen like sab will be hers now. still feels surreal",M12]]};
 /* ===== quarantine, the rp days (chapter 1) ===== */
 const OLDGC=[['HAHAHAHA naalala nyo kagabi','yung kay ano!!','OMG oo HAHAHA','inside joke #47'],['so ayun na nga','HAHAHAHAHA','gg kayo']];
-const JOIN=[['haru','sali'],['luna','me!!'],['yuki','up'],['minari','sali ako pls'],['Sab','sali ako, p\'wede pa ba?'],['ren','addd'],['seola','ako rin'],['theo','G'],['hana','waiting sa add'],['jiro','pasali hehe'],['mochi','me me me'],['aki','late na ba']];
-const GCHI=['*saGe named the group Pritong Dinosaur','*saGe changed the group photo','HAHAHAHA bakit pritong dinosaur','BARNEY???','i love it here already','*Sab joined the group'];
+const JOIN=[['yelo','sali!!'],['jisoo-turtle','me!!'],['shantal','up'],['max','sali ako pls'],['kiu','addd'],['Sab','sali ako, p\'wede pa ba?'],['rio','G'],['drew','ako rin'],['louis','waiting sa add'],['alya','pasali hehe'],['kim','me me me']];
+const GCHI=['*saGe named the group Pritong Dinosaur','*saGe changed the group photo','*saGe added yelo, jisoo-turtle, shantal, max, kiu, Sab, rio, drew, louis, alya, kim and others','HAHAHAHA bakit pritong dinosaur','BARNEY???','i love it here already'];
 /* what saGe thought when she noticed Sab */
 const NOTICED=[['laging may apostrophe ’yung chats niya. cute.','happy'],['wait. tinamaan ba ’ko sa typings pa lang?','ok'],['ang weird ko. anyway, kailan ulit siya lalapag?','happy']];
 /* inside the monthsary and anniversary balloons, from saGe to Sab. 8 or more */
