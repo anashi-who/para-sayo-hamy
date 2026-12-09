@@ -89,7 +89,7 @@ const PHOTOS=[
 ["us-20", "november 23. our first concert ever. in your area.", "2025-11"],
 ["us-21", "december 2. first baguio trip.", "2025-12"]];
 /* the note after "start" */
-const SIMULA=`Hinding-hindi ako magsasawang ikuwento nang paulit-ulit kung paano, kailan, at saan tayo unang nagkakilala. There's a certain kind of happiness in reminiscing about the moments that brought us together. No matter how many times we look back, those memories will always have a special place in my heart. So, I made this for you, our very own little world, filled with memories that I hope we'll always hold close. I hope you like it. Open this and press play, so you can relive where it all began and never forget how our story started. ❤️`;
+const SIMULA=`So i made this just for you. Open and press play, so you can relive where it all began and never forget how our story started.`;
 const LETTER=`hamy,
 
 Happy second anniversary, asawa ko.
