@@ -24,7 +24,7 @@ const CH=[
 ['january 24 to june 2025','long distance','',LAYO],
 ['thursday, june 12, 2025','graduation','',GRAD],
 ['june 29 to july 26, 2025','almost goodbye','',SELOS],
-['august 1 and 2, 2025','lomi and donuts','',LOMI],
+['august 1 and 2, 2025','donut','',LOMI],
 ['from september 24, 2025','home','',[async()=>{Object.assign(hati,{c:'me',fw:null,on:0,n:3,x:Math.min(150,W/2+20),wk:0});await go3(hati);await say('note','tomorrow is saGe’s birthday, and their monthsary too. Sab came all the way to visit.');await bday('me')},
 async()=>{if(wipe<1)await fade(0,1);Object.assign(home,{did:quick?JSON.parse(sessionStorage.did||'{}'):{},out:0,dn:0});await scene(home,30,{fit:'tank'});music('up');await fade(1,0);if(!quick)await say('me','hamy! hindi ka pa uuwi?','happy');if(!quick)await say('her','hindi muna. dito muna ako.','happy');if(!quick)await say('note','Sab stayed for a month or two. no screens this time.');if(!quick)await say('note','do at least three things together to open the door.');const d=home.did,J=[...JAR];
 const jobs={c:[52,GY-60,'cook for potchi',()=>visit(cooking)],
