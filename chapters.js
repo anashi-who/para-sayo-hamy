@@ -26,7 +26,8 @@ const CH=[
 ['june 29 to july 26, 2025','almost goodbye','',SELOS],
 ['august 1 and 2, 2025','donut','',LOMI],
 ['from september 24, 2025','birthday','',[async()=>{Object.assign(hati,{c:'me',fw:null,on:0,n:3,x:Math.min(150,W/2+20),wk:0});await go3(hati);await say('note','tomorrow is saGe’s birthday, and their monthsary too. Sab came all the way to visit.');await bday('me')},
-HATID,UWI2]],
+HATID]],
+['friday, november 7, 2025','made with love','',[SAB23,UWI2]],
 ['every visit, from 2025 until now','memories','',[async()=>{sala.q=0;await scene(sala,0,{on:0});if(hasSong&&!save.mute){music(null);song.play()}else music('warm');await fade(1,0);await say('note','they’re still long distance, but Sab keeps visiting. and every visit, the book gets thicker.');await say('me','hamy, halika. may ipapakita ako.','happy');await say('her','ano ’yan?');await ask('open our adventure book');await album();await say('her','...ang dami na pala natin.','happy');await say('me','kulang pa ’yan. we need more pages.','happy')}]],
 ['today','’til the ends of earth','',DULO],
 ['from now on','SajiRoe Space','our own house, our own space',[()=>liveInSpace()]]];

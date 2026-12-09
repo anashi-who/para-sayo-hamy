@@ -84,7 +84,8 @@ const PHOTOS=[
 ["us-14", "staring contest. we both lost."],
 ["us-15", "cake, flowers, and a kiss."],
 ["us-16", "five more minutes."],
-["us-17", "wherever you go, i’m holding your hand."]];
+["us-17", "wherever you go, i’m holding your hand."],
+["us-18", "november 7. made with love, for the birthday girl.", "2025-11"]];
 const LETTER=`hamy,
 
 Happy second anniversary, asawa ko.
