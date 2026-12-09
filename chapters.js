@@ -32,6 +32,6 @@ HATID]],
 ['sunday, november 23, 2025','concert date','',KNS],
 ['tuesday, december 2, 2025','baguio trip','',BGD],
 ['saturday, january 24, 2026','first anniversary','',UNA1],
-['every visit, from 2025 until now','memories','',[async()=>{sala.q=0;await scene(sala,0,{on:0});if(hasSong&&!save.mute){music(null);song.play()}else music('warm');await fade(1,0);await say('note','they’re still long distance, but Sab keeps visiting. and every visit, the book gets thicker.');await say('me','hamy, halika. may ipapakita ako.','happy');await say('her','ano ’yan?');await ask('open our adventure book');await album();await say('her','...ang dami na pala natin.','happy');await say('me','kulang pa ’yan. we need more pages.','happy')}]],
+['every visit, from 2025 until now','memories','',[async()=>{sala.q=0;await scene(sala,0,{on:0});if(hasSong&&!save.mu){music(null);song.play()}else music('warm');await fade(1,0);await say('note','they’re still long distance, but Sab keeps visiting. and every visit, the book gets thicker.');await say('me','hamy, halika. may ipapakita ako.','happy');await say('her','ano ’yan?');await ask('open our adventure book');await album();await say('her','...ang dami na pala natin.','happy');await say('me','kulang pa ’yan. we need more pages.','happy')}]],
 ['today','’til the ends of earth','',DULO],
 ['from now on','SajiRoe Space','our own house, our own space',[()=>liveInSpace()]]];

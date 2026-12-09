@@ -1,8 +1,8 @@
 /* ===== our song. starts by itself after a tap. blue.mp3 beside index.html wins over spotify ===== */
 const blueA=new Audio('blue.mp3');blueA.loop=true;blueA.oncanplay=()=>blueA.ok=1;
-function playB(){music(null);song.pause();if(blueA.ok){if(!save.mute){blueA.currentTime=0;blueA.play()}}else if(navigator.onLine&&!save.mute)spot(MP3.at(-1)[3]);else music('warm')}
+function playB(){music(null);song.pause();if(blueA.ok){if(!save.mu){blueA.currentTime=0;blueA.volume=save.mv;blueA.play()}}else if(navigator.onLine&&!save.mu)spot(MP3.at(-1)[3]);else music('warm')}
 function stopB(m='warm'){blueA.pause();$('player').hidden=true;$('player').innerHTML='';music(m)}
-$('snd').addEventListener('click',()=>{if(save.mute){blueA.pause();$('player').hidden=true;$('player').innerHTML=''}});
+
 for(const[k,v]of Object.entries({fd:[],trip:{},bug:-1}))SP[k]??=v;
 IP.e='#a8a2b0';const HT=['..rr...rr..','.rrrr.rrrr.','rrwrrrrrrrr','rrrrrrrrrrr','.rrrrrrrrr.','..rrrrrrr..','...rrrrr...','....rrr....','.....r.....'];
 Object.assign(I,{hp:ico(HT.map(r=>r.replace(/r/g,'p'))),hv:ico(HT.map(r=>r.replace(/r/g,'v'))),hy:ico(HT.map(r=>r.replace(/r/g,'y'))),
