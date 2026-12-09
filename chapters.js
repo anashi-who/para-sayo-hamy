@@ -25,16 +25,8 @@ const CH=[
 ['thursday, june 12, 2025','graduation','',GRAD],
 ['june 29 to july 26, 2025','almost goodbye','',SELOS],
 ['august 1 and 2, 2025','donut','',LOMI],
-['from september 24, 2025','home','',[async()=>{Object.assign(hati,{c:'me',fw:null,on:0,n:3,x:Math.min(150,W/2+20),wk:0});await go3(hati);await say('note','tomorrow is saGe’s birthday, and their monthsary too. Sab came all the way to visit.');await bday('me')},
-async()=>{if(wipe<1)await fade(0,1);Object.assign(home,{did:quick?JSON.parse(sessionStorage.did||'{}'):{},out:0,dn:0});await scene(home,30,{fit:'tank'});music('up');await fade(1,0);if(!quick)await say('me','hamy! hindi ka pa uuwi?','happy');if(!quick)await say('her','hindi muna. dito muna ako.','happy');if(!quick)await say('note','Sab stayed for a month or two. no screens this time.');if(!quick)await say('note','do at least three things together to open the door.');const d=home.did,J=[...JAR];
-const jobs={c:[52,GY-60,'cook for potchi',()=>visit(cooking)],
-p:[132,GY-30,'sabrie',()=>visit(sabrieTime)],
-s:[208,GY-52,'potchi’s sick',()=>visit(()=>alaga('me'))],
-q:[208,GY-52,'now you’re sick',async()=>{await sayout(POEM0,Y1);await visit(()=>alaga('her'));await says([...POEM.map(t=>[t,Y1]),[POEM9,Y1]])}],
-m:[280,GY-36,'slow dance',()=>visit(async()=>{await slowdance();music('up')})],
-j:[333,GY-58,'sayout jar',async()=>{for(;;){if(!J.length)J.push(...JAR);const[t,a]=J.shift();if(await sayout(t,a,'close','one more, '+(JAR.length-J.length)+'/'+JAR.length)===0)break}}],
-r:[392,GY-84,'bring saGe to school',async()=>{home.out=1;await mini('you’re saGe. hold on to her',Object.assign({},ride2));home.out=0}]};
-for(;;){const n=Object.keys(d).length,o=Object.keys(jobs).filter(k=>(!d[k]||k==='j')&&(k!=='q'||d.s)).sort((a,b)=>(d[a]||0)-(d[b]||0)).map(k=>[k,...jobs[k]]);if(n>2)o.push(['x',418,GY-22,'next']);const k=await choose(o);if(k==='x')break;await jobs[k][3]();d[k]=1;sessionStorage.did=JSON.stringify(d);burst(me.x-cx,GY-50,16,['#f8816c','#ffd07a'],40)}await sayout(THANKS,M9)},UWI2]],
+['from september 24, 2025','birthday','',[async()=>{Object.assign(hati,{c:'me',fw:null,on:0,n:3,x:Math.min(150,W/2+20),wk:0});await go3(hati);await say('note','tomorrow is saGe’s birthday, and their monthsary too. Sab came all the way to visit.');await bday('me')},
+HATID,UWI2]],
 ['every visit, from 2025 until now','memories','',[async()=>{sala.q=0;await scene(sala,0,{on:0});if(hasSong&&!save.mute){music(null);song.play()}else music('warm');await fade(1,0);await say('note','they’re still long distance, but Sab keeps visiting. and every visit, the book gets thicker.');await say('me','hamy, halika. may ipapakita ako.','happy');await say('her','ano ’yan?');await ask('open our adventure book');await album();await say('her','...ang dami na pala natin.','happy');await say('me','kulang pa ’yan. we need more pages.','happy')}]],
 ['today','’til the ends of earth','',DULO],
 ['from now on','SajiRoe Space','our own house, our own space',[()=>liveInSpace()]]];
